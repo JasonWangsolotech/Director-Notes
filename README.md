@@ -1,12 +1,22 @@
 # Director Notes
 
-**AI can edit videos. So why are revisions still such a pain?**
+**Leave video notes for Codex without typing timecodes.**
 
-Pause on a frame, circle the backpack and type “Make the backpack red.” Director Notes sends the spot, time range and comment to your Codex chat when you press **Send to Codex**.
+Pause on a frame, circle the backpack and write “Make the backpack red.” Or select a pause on the timeline and write “Cut this.” Click **Send to Codex** to send your notes with the exact times and marked areas.
+
+[**Install with Codex**](#install-with-codex) · [Watch the 39-second demo](#watch-the-demo) · [Try a sample](#try-your-first-note) · [简体中文](#简体中文)
+
+### Watch the demo
+
+https://github.com/user-attachments/assets/c10111a4-5e52-4776-949e-e4eea5b0b1d6
+
+*The review panel is real. The chat is staged, and the two AI-assisted shots were made separately. Director Notes sends feedback and compares cuts. Editing or generating the next version takes a separate step.*
 
 ### Install with Codex
 
-Free public beta 0.20.5 · Apple silicon Mac · Node.js 22+ · [Watch the 39-second demo](#watch-the-demo) · [简体中文](#简体中文)
+**Free public beta 0.20.5** · Apple silicon Mac · Local Codex plugin support · Node.js 22+
+
+[Download the Mac ZIP (1.47 MB)](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.5-beta.1/Director-Notes-Mac-0.20.5.zip) · [Manual setup](#install-or-update) · [Privacy and uninstall](#privacy-and-uninstall)
 
 **Requires Node.js 22 or later.** Codex checks your Mac first. If you need Node.js, it will show you where to get it. You decide whether to install it.
 
@@ -29,13 +39,7 @@ Confirm the installed version and tell me where you saved the sample clip.
 
 This beta requires local plugin support and hasn’t been signed for distribution or notarized by Apple. Stop if macOS shows a security warning.
 
-**Prefer to download it yourself?** [Download the Mac ZIP (1.47 MB)](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.5-beta.1/Director-Notes-Mac-0.20.5.zip) · [Manual setup](#install-or-update)
-
-### Watch the demo
-
-https://github.com/user-attachments/assets/c10111a4-5e52-4776-949e-e4eea5b0b1d6
-
-*In 39 seconds, see how to mark the backpack, request a glance back and compare both cuts. The demo uses the real review panel and a staged Codex conversation.*
+## Review a cut
 
 <img src="./review.png" alt="A pin on the sailboat at 00:03.125, a selected range ending at 00:05.250 and three notes beside the video." width="960">
 
@@ -43,7 +47,7 @@ Click a note to jump back to its frame. Drag across the timeline with Shift held
 
 ## Install or update
 
-If Codex can’t download the file, use the Mac ZIP linked above. GitHub’s **Code → Download ZIP** contains only the README and screenshot. This ZIP does not include Node.js. If prompted, install the macOS LTS package from the official Node.js website, then retry. Some formats require FFmpeg.
+Use the **Mac ZIP** above if you prefer to download the installer yourself. GitHub’s **Code → Download ZIP** contains only this guide and the screenshot. The installer requires a separate copy of Node.js. If prompted, install the macOS LTS package from the official Node.js website, then retry. Some formats require FFmpeg.
 
 <details>
 <summary>Verify the installer</summary>
@@ -90,13 +94,19 @@ By [Jason Wang](https://github.com/JasonWangsolotech) · CardToCut
 
 ## 简体中文
 
-**AI 都能剪视频了，为什么改片还这么麻烦？**
+**在画面上给 Codex 留批注，省去手打时间码的步骤。**
 
-暂停画面，圈出背包，写下「把背包改成红色」。按下「发送到 Codex」，画面位置、时间范围和修改意见就一起发到当前对话。点击批注可回看原画面。按住 Shift 拖动时间轴选区间，比较两个版本，把已完成的意见标为已解决。
+暂停视频，圈出背包，写下「把背包改成红色」。也可以在时间轴上选中一段停顿，写上「剪掉这段」。点「发送到 Codex」，批注会带着准确的时间和画面标记进入当前对话。
+
+[观看 39 秒英文演示](#watch-the-demo) · [查看审片界面](#review-a-cut)
+
+演示使用真实审片面板。对话经过编排，前后两版镜头分别借助 AI 制作。插件负责发送批注和对比版本，剪辑或生成新版视频需要另行操作。
 
 ### 用 Codex 安装
 
-免费公测版 0.20.5 · Apple 芯片 Mac · Node.js 22+ · [观看 39 秒英文演示](#watch-the-demo)
+**免费公测版 0.20.5** · Apple 芯片 Mac · 支持插件的本地 Codex 工作区 · Node.js 22+
+
+[下载 Mac 安装包（1.47 MB）](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.5-beta.1/Director-Notes-Mac-0.20.5.zip) · [手动安装步骤](#安装或升级)
 
 **需要 Node.js 22 或更高版本。** Codex 会先检查，已有可用版本就不用再装。缺少时只提示官方下载地址，由你决定是否安装。
 
@@ -119,9 +129,7 @@ SHA-256 aa559d2e4bda14d772db20ea28e2c0fb41f1596ead96996202dae6476e814413
 
 需要支持本地插件的 Codex。此测试版尚未完成 Apple 分发签名和公证，遇到 macOS 安全警告请停止。
 
-**想自己下载？** [下载 Mac 安装包（1.47 MB）](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.5-beta.1/Director-Notes-Mac-0.20.5.zip) · [手动安装步骤](#安装或升级)
-
-演示使用真实审片面板，Codex 对话经过编排。
+点击批注可以回看原画面。按住 Shift 拖动时间轴选择范围，比较两个版本，把已完成的意见标为已解决。
 
 ### 安装或升级
 
