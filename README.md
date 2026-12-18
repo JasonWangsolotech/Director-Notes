@@ -1,101 +1,132 @@
 # Director Notes
 
-**Video review in Codex for Mac** · Version 0.17.0 · Invite-only beta  
-By [Jason Wang](https://github.com/JasonWangsolotech) · CardToCut · [简体中文](#简体中文)
+**AI can edit videos. So why are revisions still such a pain?**
 
-Click the sailboat, select **00:03.125–00:05.250**, and write “Zoom in on the sailboat. Keep the audio.” The note remembers both the spot and the time range. Click it to return to that shot, then preview your feedback before sending it to Codex.
+Pause on the frame, click the sailboat and type “Zoom in here. Keep the audio.” Director Notes sends the spot, time range and comment to your Codex chat when you press **Send to Codex**.
 
-<img src="./review.png" alt="Director Notes showing a pin on the sailboat, the selected range on the timeline, and three editing notes." width="620">
+### [↓ Download for Mac — Free](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.3-beta.1/Director-Notes-Mac-0.20.3.zip)
 
-You can also step through a clip frame by frame, draw on the image, compare two cuts, or highlight a phrase in the transcript and suggest a change. Version 0.17.0 lets you reopen the last review in the same conversation. If prompted, select the original clip again to restore your notes.
+Apple silicon · 40.4 MB · Public beta 0.20.3 · [Install or update](#install-or-update) · [简体中文](#简体中文)
 
-## Join the beta
+Use the link above for the installer. GitHub’s **Code → Download ZIP** contains only this page and its screenshot.
 
-**This repository contains the overview and screenshot only.** Download ZIP does not include an installer.
+> **Already installed?** In a local Codex chat, say **“Open Director Notes so I can choose a video.”** Click **Open file** or drag in a clip. Look for **Add note** beside the player.
 
-The current beta is for Apple silicon Macs with Node.js 22 or later and a version of the ChatGPT desktop app that supports local plugins. We’re still testing installation on other Macs. If macOS blocks a step, stop and leave the security settings in place.
+<img src="./review.png" alt="A pin on the sailboat at 00:03.125, a selected range ending at 00:05.250 and three notes beside the video." width="960">
 
-To request an invitation, [open an issue](https://github.com/JasonWangsolotech/Director-Notes/issues) titled **Beta request**. Include only your Mac chip and macOS version. **Issues are public.** Keep contact details, footage, client names, notes, logs and file paths out of your post. If invited, review the beta terms and use the supplied sample clip. Report sensitive issues privately through your invitation channel.
+Click a note to jump back to its frame. Drag across the timeline with Shift held down to select a range. Compare cuts, mark finished notes as resolved and send the remaining changes together.
+
+## Install or update
+
+You need an Apple silicon Mac and a local Codex workspace that supports plugins. Node.js is bundled. Some formats require FFmpeg. This build has not completed Apple distribution signing or notarization. **If macOS blocks it, stop and keep your security settings on.**
+
+<details>
+<summary>Verify the installer</summary>
+
+In Terminal, type `shasum -a 256`, add a space, drag the downloaded ZIP into Terminal and press Return. Stop if the result differs from this SHA-256.
+
+`569d594321997e626c503c0cd9ef1d88b5de3c90d3451e6db953732716946ab3`
+
+</details>
+
+1. Save your work, close review panels and keep any previous installation and its original folder.
+2. Extract the whole ZIP. Open the **Director-Notes-Mac** folder in a local Codex chat, then paste this request.
+
+```text
+Review the installer and verify SHA256SUMS. Run /bin/sh ./Install.command to install or update Director Notes for my account. Stop on a mismatch or a security warning. Keep my notes and other plugins unchanged.
+```
+
+3. After installation succeeds, save your work and **press Command–Q to quit ChatGPT completely**. Reopen ChatGPT and start a new local Codex chat in the same folder.
+
+```text
+Run /bin/sh ./Install.command verify. If it passes, open Payload/plugins/director-notes/samples/Review-Test.mp4 with Director Notes for review only. Leave the video unchanged.
+```
+
+## Is your video opening in the default player?
+
+Clicking an MP4 in ChatGPT can open the built-in preview first. Your installation may be working fine.
+
+1. Click the **▾** beside **Open** at the top right of the preview.
+2. Under **Open in ChatGPT**, choose **Director Notes · Review MP4**. For MOV, choose **Director Notes · Review video**. Skip the **Open in another app** section.
+3. If prompted, choose **Allow once** to try it. Choose **Always allow** only if you want ChatGPT to remember this viewer for that file type. You may need to choose again for other formats. To switch back, select **Built-in** in the same menu.
+
+**No Director Notes option?** Save your work, quit ChatGPT with **Command–Q**, then reopen it. In a new local Codex chat, ask “Check that Director Notes is installed and enabled, then open it so I can choose a video.” You can also ask “Open my-cut.mp4 in Director Notes for review only.” Replace the name with your local file. You can leave Finder’s default player unchanged.
+
+## Try your first note
+
+Pause the eight-second sample at **00:03**. Click the orange square, type “Make this smaller. Just confirm you received the note for now.” Save the note, preview it and press **Send to Codex** once. Check the time in your chat, then reopen the sample to see your saved note.
 
 ## Updates and rollback
 
-Updates are manual. Changes to this page won’t update your installed plugin.
+Use the same installer for first use and upgrades. Keep the old plugin enabled and its catalog accessible. The installer backs up the previous plugin before switching versions. Use GitHub Releases for manual updates during the beta. The in-app update service is offline.
 
-1. Wait for **Saved locally** and close the review panel. If you see **Session only**, copy any unsaved work first. Keep the previous installer and back up your notes and reference images in a private folder.
-2. Get the new package and its SHA-256 checksum through your invitation channel. In Terminal, type `shasum -a 256`, add a space, drag in the ZIP and press Return. Stop if you can’t verify the source or the checksum differs.
-3. Extract the new version into its own folder and follow the enclosed instructions. Restart the desktop app, check the version and use the sample clip to test playback and note recovery.
-4. If notes disappear, a different clip opens or feedback is sent twice, stop editing. Preserve the current data and reinstall the previous version using its instructions. Don’t overwrite your notes. In 0.16.0, reopen the original file manually.
+To roll back an upgrade, close the panel and ask Codex to run `/bin/sh ./Install.command rollback` in the newer package’s folder. Quit and reopen ChatGPT. Rollback restores the previous plugin and keeps your current notes.
 
-## Privacy and local data
+## Privacy and uninstall
 
-Adding a note leaves the original file unchanged. The Mac plugin stores notes, drafts, transcripts, reference images, version history, recent reviews and project links under `~/.director-notes/`. Reviews of the same file can share notes across conversations.
+The plugin stores notes, drafts, transcripts and other review data in `~/.director-notes/`. People sharing a macOS account may see each other’s notes for the same clip. Sending feedback can share the filename, checksum, time range, comments, selected text and reference images with your Codex chat.
 
-Preview your feedback before sending it. The conversation may receive the filename, checksum, timestamps, notes, selected text and reference images. Requesting transcription can also send the filename and task details to Codex.
+To uninstall, close the panel and ask Codex to remove only `director-notes@director-notes-local` and its dedicated marketplace. Keep your notes and original media. Restart ChatGPT. Third-party notices are in the plugin folder.
 
-## Uninstall or remove data
+[Report a problem](https://github.com/JasonWangsolotech/Director-Notes/issues) with your Mac chip, macOS version, plugin version and the step that failed. Issues are public. Leave out footage, names, paths, logs and private notes.
 
-| Goal | How to do it |
-| --- | --- |
-| Remove a recent entry | Click × next to the filename. The clip and notes stay in place. |
-| Delete one note | Remove it from the list and wait for the local save. Manage any message you already sent separately. |
-| Unlink a project | Before uninstalling, ask Codex to unlink the project from Director Notes. Confirm the folder first. |
-| Uninstall and keep notes | Close the panel and ask Codex to uninstall only `director-notes@director-notes-local`, keeping originals and notes. Remove the `director-notes-local` marketplace only if it was added for this beta and has no other plugins. Restart the app and check that the plugin is no longer enabled. |
-
-<details>
-<summary>Remove local records across projects while keeping original footage and models</summary>
-
-1. Quit the desktop app. In Finder, press Shift–Command–G and enter `~/.director-notes/`. If the folder is missing, stop.
-2. Move only the records you want to remove to Trash. The `notes` folder holds notes, drafts and transcripts. Reference images are in `references`. Other records live in `recent`, `sessions`, `projects` and `versions.json`. Removing all six affects **every review project for this Mac user**. Leave `models`, original media and unfamiliar files alone.
-3. Check the result before deleting anything permanently. To undo a mistake, put the items back before reopening the plugin. Avoid overwriting files with the same name.
-
-Review messages, exported files, extracted frames, browser storage for the standalone preview, backups and downloaded packages separately. Avoid deleting shared folders.
-
-</details>
+By [Jason Wang](https://github.com/JasonWangsolotech) · CardToCut
 
 ## 简体中文
 
-**CardToCut** · 作者 [Jason Wang](https://github.com/JasonWangsolotech) · Mac 版 Codex 插件 · 0.17.0 邀请内测
+**AI 都能剪视频了，为什么改片还这么麻烦？**
 
-在画面上点一下帆船，选中 00:03.125 到 00:05.250，写下「放大帆船，保留声音」。这条意见会带上时间和位置。点击批注可以回到原画面，确认后再把意见交给 Codex。
+暂停画面，点一下帆船，写下「这里放大，保留声音」。按下「发送到 Codex」，画面位置、时间范围和修改意见就一起发到当前对话。点击批注可回看原画面。按住 Shift 拖动时间轴选区间，比较两个版本，把已完成的意见标为已解决。
 
-**本仓库只提供介绍和演示截图。** 目前没有公开安装包。GitHub 的 Download ZIP 只能下载这两个文件。
+### [↓ 免费下载 Mac 版](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.3-beta.1/Director-Notes-Mac-0.20.3.zip)
 
-### 试用与反馈
+Apple 芯片 · 40.4 MB · 0.20.3 公开测试版 · [安装或升级](#安装或升级)
 
-- 逐帧看片，在画面上打点、涂抹或圈定时间段。也可以选中字幕中的几个字，写下修改意见。
-- 0.17.0 新增「继续审片」。在原对话找回最近打开的视频，必要时重选原片。0.16.0 已支持文字稿选区批注。
-- 本轮面向使用 Apple 芯片 Mac、支持本地插件的 ChatGPT 桌面版和 Node.js 22 或更高版本的用户。换机安装仍在验证中。若 macOS 拦截，请停止操作并保留安全设置。
+请用上面的链接下载安装包。GitHub 的 **Code → Download ZIP** 只包含介绍和截图。
 
-想试用？可以在 [Issues](https://github.com/JasonWangsolotech/Director-Notes/issues) 发布标题为「申请内测」的留言，只写芯片型号和 macOS 版本。受邀后请先阅读试用许可，只使用随包样片。**留言公开可见**，请勿上传原片、日志、账号、邮箱、批注、客户信息或工程路径。涉及敏感信息或安全问题，请通过邀请时的私下联系渠道反馈。
+> **已安装？** 在本地 Codex 对话里说「打开 Director Notes，我要自己选片」。点「选择素材」或拖入视频，看到「添加批注」就可以开始。
+
+### 安装或升级
+
+需要支持本地插件的 Codex 工作区。安装包自带 Node.js，部分格式需要 FFmpeg。此版本尚未完成 Apple 分发签名和公证。**遇到系统安全警告请停止，保持系统保护开启。**
+
+1. 保存工作，关闭审片面板，保留原插件和原安装目录。核对英文部分列出的 SHA-256，校验失败请停止。
+2. 完整解压，在 Codex 中打开 **Director-Notes-Mac** 文件夹，新建本地对话并发送以下内容。
+
+```text
+检查安装脚本并核对 SHA256SUMS，运行 /bin/sh ./Install.command 安装或升级 Director Notes。校验失败或遇到系统安全警告就停止。保留我的批注和其他插件。
+```
+
+3. 安装成功后，保存工作，**按 ⌘Q 完全退出 ChatGPT**。重新打开 ChatGPT，在同一文件夹新建本地 Codex 对话，发送以下内容。
+
+```text
+运行 /bin/sh ./Install.command verify。通过后用 Director Notes 打开 Payload/plugins/director-notes/samples/Review-Test.mp4，只审片，不修改视频。
+```
+
+### 视频在默认播放器里打开了？
+
+在 ChatGPT 里点击 MP4，第一次可能先打开内置预览。这时可以手动切换。
+
+1. 点视频预览右上角「打开」旁的 **▾**。
+2. 在「使用 ChatGPT 打开」这一组里选 **Director Notes · Review MP4**。MOV 选 **Director Notes · Review video**。跳过下方的外部应用列表。
+3. 如有提示，选「允许一次」（**Allow once**）试用一次。希望以后沿用同类文件的选择，再选「始终允许」（**Always allow**）。不同格式可能要分别选择。需要切回时，在同一菜单选「内置」（**Built-in**）。
+
+**菜单里找不到？** 保存工作，按 **⌘Q** 完全退出 ChatGPT，重开后新建本地 Codex 对话，发送「请检查 Director Notes 是否已安装并启用，然后打开它让我选片」。也可以说「用 Director Notes 打开 my-cut.mp4，只审片」，把文件名换成你的本地视频。无需更改访达的默认播放器。
+
+### 试试第一条批注
+
+把 8 秒样片暂停在 **第 3 秒**，点击橙色方块，写下「把这里缩小一点。本次只确认收到批注」。保存并预览后，点一次「发送到 Codex」。核对对话里的时间，再打开样片检查批注。
 
 ### 更新与回退
 
-目前由受邀者手动更新。此页面的更新不会自动安装或更改电脑上的插件。
+首次安装和升级共用一个包。保留旧版启用状态和原目录，安装器会在切换前备份旧插件。测试期间从 GitHub Releases 手动升级，插件内在线更新尚未启用。
 
-1. 等待「已保存至本机」，关闭审片面板。若显示「仅本次保留」，先复制未保存的意见。保留上一版安装包，将要保留的笔记和参考图备份到自己的私密目录。
-2. 从原邀请渠道取得新包和校验值。用 Mac 终端输入 `shasum -a 256 `，在末尾留一个空格，把 ZIP 拖进窗口并按回车。逐字比对结果。来源不明或校验值不符时停止安装。
-3. 将新版解压到独立目录，按该版本随附指引更新。重启桌面应用，先用样片确认版本、播放和批注恢复。不要把新旧目录混在一起。
-4. 出现错片、笔记缺失或重复提交时，停止写入，保留现场数据。按上一版指引重新安装原版本，不要直接覆盖笔记。0.16.0 没有最近审片入口，需重新打开原片。
+升级后如需回退，关闭面板，在刚安装的新版文件夹里让 Codex 运行 `/bin/sh ./Install.command rollback`，然后完全退出并重开 ChatGPT。回退会恢复旧版插件，保留当前批注。
 
-### 隐私与删除
+### 隐私与卸载
 
-本机版在 `~/.director-notes/` 保存批注、草稿、参考图、版本关系、最近记录和项目关联。同一原片的批注可跨对话恢复。添加批注不会改动原片。主动提交时，片名、校验码、时间、批注和选定的文字或参考图可能进入当前 Codex 对话。提交前先预览。请求自动转写也可能向对话发送片名和任务信息。
+批注、草稿、文字稿等审片记录保存在 `~/.director-notes/`。共用同一 macOS 账户的人可能看到相同素材的批注。提交意见时，文件名、校验码、所选时间、批注、选中文字和参考图可能发到 Codex 对话。
 
-| 想做什么 | 操作 |
-| --- | --- |
-| 从最近列表移除 | 点击片名旁的 ×，保留原片和笔记。 |
-| 删除一条批注 | 在批注列表删除，等待本机保存。已发到对话的内容仍需单独处理。 |
-| 解除项目关联 | 卸载前对 Codex 说「解除 Director Notes 对这个项目的关联」，核对项目后再确认。 |
-| 只卸载插件 | 关闭面板，对 Codex 说「只卸载 director-notes@director-notes-local，保留原片和笔记。仅在确认本次添加的 director-notes-local 没有其他插件时移除这个来源。」重启后确认插件不再启用。 |
-| 同时清理本机记录 | 按下方步骤检查后手动移到废纸篓。 |
+卸载时关闭面板，让 Codex 仅移除 `director-notes@director-notes-local` 和它的专属插件市场，保留笔记与原片，然后重启 ChatGPT。第三方许可随插件提供。
 
-<details>
-<summary>如何清理本机记录，保留原片和模型</summary>
-
-1. 确认所有对话都不再需要这些记录，退出桌面应用。在访达按 ⇧⌘G，输入 `~/.director-notes/`。找不到时不要删除其他目录。
-2. 只将要清理的项目移到废纸篓。笔记、草稿和文字稿在 `notes`，参考图在 `references`，其他记录为 `recent`、`sessions`、`projects` 和 `versions.json`。清理全部这些项目会影响这台 Mac 当前用户的所有审片项目。保留 `models` 和不认识的文件。不要删除原片或整个项目文件夹。
-3. 确认前先保留废纸篓内容。误操作时可在重新打开插件前放回原处，遇到同名文件请勿覆盖。需要永久删除时仅处理已核对的项目，并检查自行保留的备份、安装包和解压目录。
-
-上述步骤不清理聊天记录、导出文件、项目中的提帧副本、独立体验页浏览器存储或其他备份。请分别检查，不要批量删除共享目录。
-
-</details>
+[反馈问题](https://github.com/JasonWangsolotech/Director-Notes/issues)时请注明芯片、系统版本、插件版本和出错步骤。反馈公开可见，请勿上传原片、姓名、路径、日志或私人批注。
