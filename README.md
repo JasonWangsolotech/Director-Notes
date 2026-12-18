@@ -2,13 +2,19 @@
 
 **AI can edit videos. So why are revisions still such a pain?**
 
-Pause on the frame, click the sailboat and type “Zoom in here. Keep the audio.” Director Notes sends the spot, time range and comment to your Codex chat when you press **Send to Codex**.
+Pause on a frame, circle the backpack and type “Make the backpack red.” Director Notes sends the spot, time range and comment to your Codex chat when you press **Send to Codex**.
 
 ### [↓ Download for Mac — Free](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.3-beta.1/Director-Notes-Mac-0.20.3.zip)
 
 Apple silicon · 40.4 MB · Public beta 0.20.3 · [Install or update](#install-or-update) · [简体中文](#简体中文)
 
 Use the link above for the installer. GitHub’s **Code → Download ZIP** contains only this page and its screenshot.
+
+### Watch the demo
+
+https://github.com/user-attachments/assets/989cbf0e-54d6-47a4-a3b9-15d372a92f7b
+
+*In 39 seconds, see how to mark the backpack, request a glance back and compare both cuts. The demo uses the real review panel and a staged Codex conversation.*
 
 > **Already installed?** In a local Codex chat, say **“Open Director Notes so I can choose a video.”** Click **Open file** or drag in a clip. Look for **Add note** beside the player.
 
@@ -76,13 +82,15 @@ By [Jason Wang](https://github.com/JasonWangsolotech) · CardToCut
 
 **AI 都能剪视频了，为什么改片还这么麻烦？**
 
-暂停画面，点一下帆船，写下「这里放大，保留声音」。按下「发送到 Codex」，画面位置、时间范围和修改意见就一起发到当前对话。点击批注可回看原画面。按住 Shift 拖动时间轴选区间，比较两个版本，把已完成的意见标为已解决。
+暂停画面，圈出背包，写下「把背包改成红色」。按下「发送到 Codex」，画面位置、时间范围和修改意见就一起发到当前对话。点击批注可回看原画面。按住 Shift 拖动时间轴选区间，比较两个版本，把已完成的意见标为已解决。
 
 ### [↓ 免费下载 Mac 版](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.3-beta.1/Director-Notes-Mac-0.20.3.zip)
 
 Apple 芯片 · 40.4 MB · 0.20.3 公开测试版 · [安装或升级](#安装或升级)
 
 请用上面的链接下载安装包。GitHub 的 **Code → Download ZIP** 只包含介绍和截图。
+
+[观看 39 秒英文演示](#watch-the-demo) · 演示使用真实审片面板，Codex 对话经过编排。
 
 > **已安装？** 在本地 Codex 对话里说「打开 Director Notes，我要自己选片」。点「选择素材」或拖入视频，看到「添加批注」就可以开始。
 
