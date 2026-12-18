@@ -4,11 +4,11 @@
 
 Pause on a frame, circle the backpack and type “Make the backpack red.” Director Notes sends the spot, time range and comment to your Codex chat when you press **Send to Codex**.
 
-### [↓ Download for Mac — Free](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.3-beta.1/Director-Notes-Mac-0.20.3.zip)
+### [↓ Download for Mac — Free](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.4-beta.1/Director-Notes-Mac-0.20.4.zip)
 
-Apple silicon · 40.4 MB · Public beta 0.20.3 · [Install or update](#install-or-update) · [简体中文](#简体中文)
+Apple silicon · 40.4 MB · Public beta 0.20.4 · [Install or update](#install-or-update) · [简体中文](#简体中文)
 
-Use the link above for the installer. GitHub’s **Code → Download ZIP** contains only this page and its screenshot.
+**After downloading, unzip the file and double-click Start Here.html.** Keep the whole folder together. GitHub’s **Code → Download ZIP** contains only this page and its screenshot.
 
 ### Watch the demo
 
@@ -31,22 +31,13 @@ You need an Apple silicon Mac and a local Codex workspace that supports plugins.
 
 In Terminal, type `shasum -a 256`, add a space, drag the downloaded ZIP into Terminal and press Return. Stop if the result differs from this SHA-256.
 
-`569d594321997e626c503c0cd9ef1d88b5de3c90d3451e6db953732716946ab3`
+`1640a29728694f05d7a483a59a007660b1eb6f0f36b88247b154895b20d60f18`
 
 </details>
 
-1. Save your work, close review panels and keep any previous installation and its original folder.
-2. Extract the whole ZIP. Open the **Director-Notes-Mac** folder in a local Codex chat, then paste this request.
-
-```text
-Review the installer and verify SHA256SUMS. Run /bin/sh ./Install.command to install or update Director Notes for my account. Stop on a mismatch or a security warning. Keep my notes and other plugins unchanged.
-```
-
-3. After installation succeeds, save your work and **press Command–Q to quit ChatGPT completely**. Reopen ChatGPT and start a new local Codex chat in the same folder.
-
-```text
-Run /bin/sh ./Install.command verify. If it passes, open Payload/plugins/director-notes/samples/Review-Test.mp4 with Director Notes for review only. Leave the video unchanged.
-```
+1. Unzip the download and double-click **Start Here.html** in **Director-Notes-Mac**. Leave the page open. If you’re updating, save your work, close review panels and keep the old installation.
+2. In ChatGPT for Mac, open the entire folder in a local Codex chat. On the setup page, click **Copy install request**. Paste it into the chat and press Return. If copying is blocked, expand **Read the request** and copy the text manually.
+3. When Codex confirms success, save your work and **press Command–Q to quit ChatGPT completely**. Reopen it and start a new local Codex chat in the same folder. Return to the page, click **Copy sample request** and send it in the new chat. Look for **Add note**.
 
 ## Is your video opening in the default player?
 
@@ -66,7 +57,7 @@ Pause the eight-second sample at **00:03**. Click the orange square, type “Mak
 
 Use the same installer for first use and upgrades. Keep the old plugin enabled and its catalog accessible. The installer backs up the previous plugin before switching versions. Use GitHub Releases for manual updates during the beta. The in-app update service is offline.
 
-To roll back an upgrade, close the panel and ask Codex to run `/bin/sh ./Install.command rollback` in the newer package’s folder. Quit and reopen ChatGPT. Rollback restores the previous plugin and keeps your current notes.
+To roll back an upgrade, close the panel and ask Codex to run `/bin/sh ./.install/Install.command rollback` in the newer package’s folder. Quit and reopen ChatGPT. Rollback restores the previous plugin and keeps your current notes.
 
 ## Privacy and uninstall
 
@@ -84,11 +75,11 @@ By [Jason Wang](https://github.com/JasonWangsolotech) · CardToCut
 
 暂停画面，圈出背包，写下「把背包改成红色」。按下「发送到 Codex」，画面位置、时间范围和修改意见就一起发到当前对话。点击批注可回看原画面。按住 Shift 拖动时间轴选区间，比较两个版本，把已完成的意见标为已解决。
 
-### [↓ 免费下载 Mac 版](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.3-beta.1/Director-Notes-Mac-0.20.3.zip)
+### [↓ 免费下载 Mac 版](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.4-beta.1/Director-Notes-Mac-0.20.4.zip)
 
-Apple 芯片 · 40.4 MB · 0.20.3 公开测试版 · [安装或升级](#安装或升级)
+Apple 芯片 · 40.4 MB · 0.20.4 公开测试版 · [安装或升级](#安装或升级)
 
-请用上面的链接下载安装包。GitHub 的 **Code → Download ZIP** 只包含介绍和截图。
+**下载后解压，双击 Start Here.html。** 请保留整个文件夹。GitHub 的 **Code → Download ZIP** 只包含介绍和截图。
 
 [观看 39 秒英文演示](#watch-the-demo) · 演示使用真实审片面板，Codex 对话经过编排。
 
@@ -98,18 +89,9 @@ Apple 芯片 · 40.4 MB · 0.20.3 公开测试版 · [安装或升级](#安装�
 
 需要支持本地插件的 Codex 工作区。安装包自带 Node.js，部分格式需要 FFmpeg。此版本尚未完成 Apple 分发签名和公证。**遇到系统安全警告请停止，保持系统保护开启。**
 
-1. 保存工作，关闭审片面板，保留原插件和原安装目录。核对英文部分列出的 SHA-256，校验失败请停止。
-2. 完整解压，在 Codex 中打开 **Director-Notes-Mac** 文件夹，新建本地对话并发送以下内容。
-
-```text
-检查安装脚本并核对 SHA256SUMS，运行 /bin/sh ./Install.command 安装或升级 Director Notes。校验失败或遇到系统安全警告就停止。保留我的批注和其他插件。
-```
-
-3. 安装成功后，保存工作，**按 ⌘Q 完全退出 ChatGPT**。重新打开 ChatGPT，在同一文件夹新建本地 Codex 对话，发送以下内容。
-
-```text
-运行 /bin/sh ./Install.command verify。通过后用 Director Notes 打开 Payload/plugins/director-notes/samples/Review-Test.mp4，只审片，不修改视频。
-```
+1. 核对英文部分的 SHA-256，校验失败请停止。解压并双击 **Director-Notes-Mac** 里的 **Start Here.html**，先保留这个页面。升级前请保存工作，关闭审片面板，保留旧版和原目录。
+2. 在 Mac 版 ChatGPT 的本地 Codex 对话中打开整个文件夹。回到引导页点「复制安装请求」，粘贴到对话里并发送。如果浏览器限制复制，展开「查看请求内容」手动复制。
+3. 等 Codex 确认安装成功，保存工作，**按 ⌘Q 完全退出 ChatGPT**。重开后在同一文件夹新建本地 Codex 对话，回到引导页点「复制样片请求」，在新对话里粘贴并发送。看到「添加批注」即可试用。
 
 ### 视频在默认播放器里打开了？
 
@@ -129,7 +111,7 @@ Apple 芯片 · 40.4 MB · 0.20.3 公开测试版 · [安装或升级](#安装�
 
 首次安装和升级共用一个包。保留旧版启用状态和原目录，安装器会在切换前备份旧插件。测试期间从 GitHub Releases 手动升级，插件内在线更新尚未启用。
 
-升级后如需回退，关闭面板，在刚安装的新版文件夹里让 Codex 运行 `/bin/sh ./Install.command rollback`，然后完全退出并重开 ChatGPT。回退会恢复旧版插件，保留当前批注。
+升级后如需回退，关闭面板，在刚安装的新版文件夹里让 Codex 运行 `/bin/sh ./.install/Install.command rollback`，然后完全退出并重开 ChatGPT。回退会恢复旧版插件，保留当前批注。
 
 ### 隐私与卸载
 
