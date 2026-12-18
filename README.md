@@ -33,7 +33,7 @@ This beta requires local plugin support and hasn’t been signed for distributio
 
 ### Watch the demo
 
-https://github.com/user-attachments/assets/b3701796-0beb-4ba7-88f6-b970d2073be1
+https://github.com/user-attachments/assets/c10111a4-5e52-4776-949e-e4eea5b0b1d6
 
 *In 39 seconds, see how to mark the backpack, request a glance back and compare both cuts. The demo uses the real review panel and a staged Codex conversation.*
 
