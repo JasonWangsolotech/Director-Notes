@@ -6,15 +6,19 @@ Pause on a frame, circle the backpack and type “Make the backpack red.” Dire
 
 ### Install with Codex
 
-Free public beta 0.20.4 · Apple silicon Mac · [Watch the 39-second demo](#watch-the-demo) · [简体中文](#简体中文)
+Free public beta 0.20.5 · Apple silicon Mac · Node.js 22+ · [Watch the 39-second demo](#watch-the-demo) · [简体中文](#简体中文)
 
-Click **Copy** in the top-right corner of the box below. Paste the prompt into a **local Codex chat in ChatGPT for Mac** and press Return. Codex can download the ZIP for you. If you’re updating, save your work and close any review panels first.
+**Requires Node.js 22 or later.** Codex checks your Mac first. If you need Node.js, it will show you where to get it. You decide whether to install it.
+
+Copy the prompt below, paste it into a **local Codex chat in ChatGPT for Mac** and press Return. Before updating, save your work and close any review panels.
 
 ```text
-Install or update Director Notes 0.20.4 for my Mac account.
-Download this ZIP and verify its SHA-256 before extracting it.
-https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.4-beta.1/Director-Notes-Mac-0.20.4.zip
-SHA-256 1640a29728694f05d7a483a59a007660b1eb6f0f36b88247b154895b20d60f18
+Install or update Director Notes 0.20.5 for my Mac account.
+Check for an existing Node.js 22+ first. Do not download or install Node.js.
+If unavailable, stop and show the official Node.js LTS download link.
+Otherwise download this ZIP and verify its SHA-256 before extracting it.
+https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.5-beta.1/Director-Notes-Mac-0.20.5.zip
+SHA-256 aa559d2e4bda14d772db20ea28e2c0fb41f1596ead96996202dae6476e814413
 Extract it into a new folder. Review the installer and verify SHA256SUMS in .install.
 Run /bin/sh ./.install/Install.command from the extracted Director-Notes-Mac folder.
 Stop on any failed check or security warning. Keep my notes and other plugins intact.
@@ -25,7 +29,7 @@ Confirm the installed version and tell me where you saved the sample clip.
 
 This beta requires local plugin support and hasn’t been signed for distribution or notarized by Apple. Stop if macOS shows a security warning.
 
-**Prefer to download it yourself?** [Download the Mac ZIP (40.4 MB)](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.4-beta.1/Director-Notes-Mac-0.20.4.zip) · [Manual setup](#install-or-update)
+**Prefer to download it yourself?** [Download the Mac ZIP (1.47 MB)](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.5-beta.1/Director-Notes-Mac-0.20.5.zip) · [Manual setup](#install-or-update)
 
 ### Watch the demo
 
@@ -39,14 +43,14 @@ Click a note to jump back to its frame. Drag across the timeline with Shift held
 
 ## Install or update
 
-If Codex can’t download the file, use the Mac ZIP linked above. GitHub’s **Code → Download ZIP** contains only the README and screenshot. Node.js is bundled with the installer. Some formats require FFmpeg.
+If Codex can’t download the file, use the Mac ZIP linked above. GitHub’s **Code → Download ZIP** contains only the README and screenshot. This ZIP does not include Node.js. If prompted, install the macOS LTS package from the official Node.js website, then retry. Some formats require FFmpeg.
 
 <details>
 <summary>Verify the installer</summary>
 
 In Terminal, type `shasum -a 256`, add a space, drag the downloaded ZIP into Terminal and press Return. Stop if the result differs from this SHA-256.
 
-`1640a29728694f05d7a483a59a007660b1eb6f0f36b88247b154895b20d60f18`
+`aa559d2e4bda14d772db20ea28e2c0fb41f1596ead96996202dae6476e814413`
 
 </details>
 
@@ -92,15 +96,19 @@ By [Jason Wang](https://github.com/JasonWangsolotech) · CardToCut
 
 ### 用 Codex 安装
 
-免费公测版 0.20.4 · Apple 芯片 Mac · [观看 39 秒英文演示](#watch-the-demo)
+免费公测版 0.20.5 · Apple 芯片 Mac · Node.js 22+ · [观看 39 秒英文演示](#watch-the-demo)
 
-点击下方文本框右上角的**复制图标**，粘贴到 **Mac 版 ChatGPT 的本地 Codex 对话**里，按回车发送。Codex 可以帮你下载安装包。如果是升级，先保存工作并关闭审片面板。
+**需要 Node.js 22 或更高版本。** Codex 会先检查，已有可用版本就不用再装。缺少时只提示官方下载地址，由你决定是否安装。
+
+复制下方指令，粘贴到 **Mac 版 ChatGPT 的本地 Codex 对话**里，按回车发送。升级前请保存工作并关闭审片面板。
 
 ```text
-请为我的 Mac 账户安装或升级 Director Notes 0.20.4。
-下载以下 ZIP，解压前先核对 SHA-256。
-https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.4-beta.1/Director-Notes-Mac-0.20.4.zip
-SHA-256 1640a29728694f05d7a483a59a007660b1eb6f0f36b88247b154895b20d60f18
+请为我的 Mac 账户安装或升级 Director Notes 0.20.5。
+先检查本机是否已有 Node.js 22 或更高版本，不要下载或安装 Node.js。
+如果不满足条件，请停止并提示 Node.js 官网的 LTS 下载地址。
+满足条件后下载以下 ZIP，解压前先核对 SHA-256。
+https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.5-beta.1/Director-Notes-Mac-0.20.5.zip
+SHA-256 aa559d2e4bda14d772db20ea28e2c0fb41f1596ead96996202dae6476e814413
 解压到新文件夹。检查安装程序，在 .install 目录内核对 SHA256SUMS。
 从解压后的 Director-Notes-Mac 文件夹运行 /bin/sh ./.install/Install.command
 校验失败或遇到安全警告就停止。保留我的批注和其他插件。
@@ -111,13 +119,13 @@ SHA-256 1640a29728694f05d7a483a59a007660b1eb6f0f36b88247b154895b20d60f18
 
 需要支持本地插件的 Codex。此测试版尚未完成 Apple 分发签名和公证，遇到 macOS 安全警告请停止。
 
-**想自己下载？** [下载 Mac 安装包（40.4 MB）](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.4-beta.1/Director-Notes-Mac-0.20.4.zip) · [手动安装步骤](#安装或升级)
+**想自己下载？** [下载 Mac 安装包（1.47 MB）](https://github.com/JasonWangsolotech/Director-Notes/releases/download/v0.20.5-beta.1/Director-Notes-Mac-0.20.5.zip) · [手动安装步骤](#安装或升级)
 
 演示使用真实审片面板，Codex 对话经过编排。
 
 ### 安装或升级
 
-如果 Codex 无法下载，请使用上方的 Mac 安装包链接。GitHub 的 **Code → Download ZIP** 只包含介绍和截图。安装包自带 Node.js，部分格式需要 FFmpeg。
+如果 Codex 无法下载，请使用上方的 Mac 安装包链接。GitHub 的 **Code → Download ZIP** 只包含介绍和截图。安装包不含 Node.js。如有需要，可从 Node.js 官网自行安装 macOS 版 LTS 后重试。部分格式需要 FFmpeg。
 
 1. 核对英文部分的 SHA-256，校验失败请停止。解压并双击 **Director-Notes-Mac** 里的 **Start Here.html**，先保留这个页面。升级前请保存工作，关闭审片面板，保留旧版和原目录。
 2. 在 Mac 版 ChatGPT 的本地 Codex 对话中打开整个文件夹。回到引导页点「复制安装请求」，粘贴到对话里并发送。如果浏览器限制复制，展开「查看请求内容」手动复制。
